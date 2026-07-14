@@ -16,7 +16,7 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jk-hospital.vercel.app"),
+  metadataBase: new URL("https://jk-hospital-pearl.vercel.app"),
   title: {
     default: "JK Hospital | Specialist Care in Lakshmipura, Bengaluru",
     template: "%s | JK Hospital",
