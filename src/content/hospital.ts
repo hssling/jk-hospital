@@ -110,12 +110,6 @@ export const hospital = {
       alt: "Observation and treatment ward at JK Hospital",
     },
     {
-      name: "Treatment spaces",
-      description: "Purpose-equipped clinical spaces for treatment and close observation.",
-      image: "/images/facilities/treatment.jpg",
-      alt: "Treatment area at JK Hospital",
-    },
-    {
       name: "Laboratory",
       description: "On-site diagnostics that help clinical teams make informed decisions.",
       image: "/images/facilities/laboratory.jpg",
