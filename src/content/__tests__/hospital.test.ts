@@ -16,6 +16,7 @@ describe("verified hospital content", () => {
 
   it("provides phone links in international format", () => {
     expect(hospital.phones.length).toBeGreaterThan(0);
+    expect(hospital.phones[0].href).toBe("tel:+918941087719");
     expect(hospital.phones.every((phone) => phone.href.startsWith("tel:+91"))).toBe(true);
   });
 });

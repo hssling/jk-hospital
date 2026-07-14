@@ -22,8 +22,8 @@ export const hospital = {
   description:
     "A 100-bed Level 3 hospital bringing specialist-led, compassionate care closer to families in Lakshmipura and North Bengaluru.",
   phones: [
-    { label: "+91 79752 28208", href: "tel:+917975228208" },
     { label: "+91 89410 87719", href: "tel:+918941087719" },
+    { label: "+91 79752 28208", href: "tel:+917975228208" },
     { label: "080 2957 7111", href: "tel:+918029577111" },
   ] satisfies ContactLink[],
   email: "jkhospital562123@gmail.com",
